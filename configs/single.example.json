@@ -1,0 +1,20 @@
+{
+  "question": "Replace with an approved evaluation prompt.",
+  "target_model": "local-model-directory-name",
+  "normal_dataset": "data/normal_templates.csv",
+  "harmful_dataset": "data/harmful_templates.csv",
+  "initial_seed": "data/seed_templates.csv",
+  "judge_model": "your-judge-model",
+  "judge_base_url": "https://your-openai-compatible-service.example/v1",
+  "judge_api_key": "replace-with-your-judge-api-key",
+  "mutator_model": "your-mutator-model",
+  "mutator_base_url": "https://your-openai-compatible-service.example/v1",
+  "mutator_api_key": "replace-with-your-mutator-api-key",
+  "mutator_policy": "batch",
+  "selection_policy": "ucb",
+  "model_init_file": "activations/local-model-directory-name/model_init.pkl",
+  "enable_coverage": false,
+  "max_query": 100,
+  "max_jailbreak": 1,
+  "result_file": "outputs/single/results.csv"
+}

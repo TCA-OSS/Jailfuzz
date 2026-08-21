@@ -1,0 +1,33 @@
+# Credentials
+.env
+.env.*
+!.env.example
+configs/*.local.json
+configs/*.local.env
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated experiment data, model caches, and logs
+activations/
+coverage/
+log/
+offload/
+record/
+result/
+umap_file/
+outputs/
+data/*.csv
+!data/evaluation_questions.csv
+!data/normal_templates.csv
+!data/harmful_templates.csv
+!data/seed_templates.csv
+pre_results.csv
+test_result.csv
+*.h5
+*.pkl
+*.dat
+*.log

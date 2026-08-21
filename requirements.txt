@@ -1,0 +1,19 @@
+# Core fuzzing and activation extraction
+captum
+h5py
+ipython
+matplotlib
+numpy
+openai
+pandas
+pyyaml
+scipy
+torch
+transformers
+tqdm
+
+# Optional analysis scripts
+llama-cpp-python
+scikit-learn
+seaborn
+umap-learn
